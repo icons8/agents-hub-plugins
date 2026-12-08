@@ -17,7 +17,7 @@
    HUB_CORE=$PWD/core python3 tools/catalog.py add <owner>/hub-plugin-<name>
    ```
    It pins the current head of your repo, reads the manifest, writes the entry (version, description, rights, your
-   login as `author`) and copies the icon into `icons/`.
+   login as `author`, today as `added`, kept on later updates) and copies the icon into `icons/`.
 3. Check: `HUB_CORE=$PWD/core python3 tools/catalog.py verify` and
    `(cd core && python3 -m core.marketplace validate .. --strict)`.
 4. Open a pull request. CI runs the same two checks.
