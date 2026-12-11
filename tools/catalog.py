@@ -17,6 +17,7 @@ A copy the catalog keeps holds no history of the author: it is a chain of snapsh
 install, its message naming the author's commit it was made from (SNAPSHOT) with the author as a co-author.
 """
 import argparse
+import datetime
 import io
 import json
 import os
@@ -38,7 +39,7 @@ FILE = marketplace.FILE
 EXCLUDE = "exclude.txt"
 CATEGORY = (("themes", "themes"), ("skills", "skills"), ("process", "tools"), ("page", "interface"))
 ORDER = ("name", "type", "source", "version", "description", "category", "tags", "author", "upstream", "icon", "hubs",
-         "rights")
+         "added", "rights")
 CONTRIBUTORS = "CONTRIBUTORS.md"
 README = "README.md"
 AUTHORS = ("<!-- authors: tools/catalog.py contributors -->", "<!-- /authors -->")
@@ -145,6 +146,7 @@ def category(man):
 def entry(folder, repo, sha, info, old=None):
     man = info["man"]
     e = dict(old or {})
+    e.setdefault("added", datetime.date.today().isoformat())
     e.update({"name": man["name"], "type": "plugin", "source": {"github": repo, "sha": sha}, "rights": info["rights"],
               "author": owner(e, repo), "category": (old or {}).get("category") or category(man),
               "tags": (old or {}).get("tags") or sorted(

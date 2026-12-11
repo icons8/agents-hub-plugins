@@ -26,6 +26,7 @@
    },
    "icon": "icons/chat-images.png",
    "hubs": 3,
+   "added": "2026-10-12",
    "rights": {
     "page": true
    }
@@ -50,6 +51,7 @@
    },
    "icon": "icons/choice-images.png",
    "hubs": 2,
+   "added": "2026-10-14",
    "rights": {
     "page": true
    }
@@ -73,6 +75,7 @@
     "sha": "a5b045339bb831083a021ad03323c4e5395c6453"
    },
    "hubs": 4,
+   "added": "2026-10-03",
    "rights": {
     "page": true
    }
@@ -96,6 +99,7 @@
     "sha": "f705f8696e196551fecf95198ff3c2aee4afe433"
    },
    "icon": "icons/dark-optimized.svg",
+   "added": "2026-10-05",
    "rights": {
     "themes": true
    }
@@ -120,6 +124,7 @@
    },
    "icon": "icons/direction-icons.png",
    "hubs": 2,
+   "added": "2026-10-07",
    "rights": {
     "page": true
    }
@@ -144,6 +149,7 @@
    },
    "icon": "icons/gpt-image.png",
    "hubs": 2,
+   "added": "2026-10-07",
    "rights": {
     "skills": true
    }
@@ -168,6 +174,7 @@
    },
    "icon": "icons/granola-meetings.svg",
    "hubs": 4,
+   "added": "2026-10-14",
    "rights": {
     "skills": true
    }
@@ -192,6 +199,7 @@
    },
    "icon": "icons/hide-sidebar.png",
    "hubs": 2,
+   "added": "2026-10-20",
    "rights": {
     "page": true
    }
@@ -217,6 +225,7 @@
    },
    "icon": "icons/hub-design.png",
    "hubs": 2,
+   "added": "2026-10-20",
    "rights": {
     "page": true,
     "process": "python3 server.py"
@@ -242,6 +251,7 @@
     "sha": "116947bd43fdcde8ef3ec166bc8ebbb63404a119"
    },
    "icon": "icons/hyperspace.svg",
+   "added": "2026-10-05",
    "rights": {
     "page": true,
     "themes": true
@@ -267,6 +277,7 @@
    },
    "icon": "icons/ios-themes.png",
    "hubs": 4,
+   "added": "2026-10-06",
    "rights": {
     "page": true,
     "themes": true
@@ -293,6 +304,7 @@
    },
    "icon": "icons/jira-board.png",
    "hubs": 4,
+   "added": "2026-10-06",
    "rights": {
     "page": true,
     "process": "python3 main.py"
@@ -318,6 +330,7 @@
    },
    "icon": "icons/mascot.svg",
    "hubs": 2,
+   "added": "2026-10-04",
    "rights": {
     "page": true
    }
@@ -342,6 +355,7 @@
    },
    "icon": "icons/mascots.png",
    "hubs": 2,
+   "added": "2026-10-07",
    "rights": {
     "page": true
    }
@@ -365,6 +379,7 @@
     "sha": "b14753ba98ecfb0128bcb7ef34c64728ad6eae5e"
    },
    "icon": "icons/md-panel.svg",
+   "added": "2026-10-12",
    "rights": {
     "page": true
    }
@@ -390,6 +405,7 @@
    },
    "icon": "icons/notify.svg",
    "hubs": 5,
+   "added": "2026-10-06",
    "rights": {
     "page": true,
     "process": "python3 main.py"
@@ -416,6 +432,7 @@
    },
    "icon": "icons/petdex.png",
    "hubs": 1,
+   "added": "2026-10-07",
    "rights": {
     "page": true,
     "process": "python3 main.py"
@@ -441,6 +458,7 @@
    },
    "icon": "icons/pin-directions.png",
    "hubs": 2,
+   "added": "2026-10-07",
    "rights": {
     "page": true
    }
@@ -465,6 +483,7 @@
    },
    "icon": "icons/quiet-unread.png",
    "hubs": 3,
+   "added": "2026-10-16",
    "rights": {
     "page": true
    }
@@ -490,6 +509,7 @@
    },
    "icon": "icons/ram.png",
    "hubs": 2,
+   "added": "2026-10-07",
    "rights": {
     "page": true,
     "process": "python3 main.py"
@@ -515,6 +535,7 @@
    },
    "icon": "icons/recent-first.png",
    "hubs": 2,
+   "added": "2026-10-07",
    "rights": {
     "page": true
    }
@@ -539,6 +560,7 @@
    },
    "icon": "icons/reveal-links.png",
    "hubs": 2,
+   "added": "2026-10-09",
    "rights": {
     "page": true
    }
@@ -563,6 +585,7 @@
    },
    "icon": "icons/session-mute.svg",
    "hubs": 1,
+   "added": "2026-10-19",
    "rights": {
     "page": true
    }
@@ -587,6 +610,7 @@
    },
    "icon": "icons/sounds.svg",
    "hubs": 4,
+   "added": "2026-10-04",
    "rights": {
     "page": true
    }
@@ -612,6 +636,7 @@
    },
    "icon": "icons/tasks.svg",
    "hubs": 1,
+   "added": "2026-10-12",
    "rights": {
     "page": true,
     "process": "sh run.sh"
@@ -638,6 +663,7 @@
    },
    "icon": "icons/unix-terminal.png",
    "hubs": 6,
+   "added": "2026-10-05",
    "rights": {
     "page": true,
     "themes": true
@@ -663,6 +689,7 @@
    },
    "icon": "icons/video-feedback.png",
    "hubs": 2,
+   "added": "2026-10-15",
    "rights": {
     "page": true
    }
@@ -687,6 +714,7 @@
    },
    "icon": "icons/whip.png",
    "hubs": 1,
+   "added": "2026-10-06",
    "rights": {
     "page": true
    }
@@ -710,6 +738,7 @@
     "sha": "6fedfa2ca0e9aed581ee910fcd3c7591a8a3b923"
    },
    "icon": "icons/wide-feed.svg",
+   "added": "2026-10-12",
    "rights": {
     "page": true
    }
@@ -734,6 +763,7 @@
    },
    "icon": "icons/write-lamp.png",
    "hubs": 1,
+   "added": "2026-10-07",
    "rights": {
     "page": true
    }

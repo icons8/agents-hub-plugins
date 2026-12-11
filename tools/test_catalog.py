@@ -391,5 +391,17 @@ class ContributorsTest(unittest.TestCase):
                       catalog.authors_block(data))
 
 
+class Added(unittest.TestCase):
+    INFO = {"man": {"name": "x", "version": "1.0", "description": "X", "themes": [], "skills": False, "run": None,
+                    "web": ["a.js"]}, "rights": {"page": True}}
+
+    def test_a_new_entry_gets_today_and_an_update_keeps_its_day(self):
+        with mock.patch.object(catalog, "icon", return_value=None):
+            new = catalog.entry("/nowhere", "bob/hub-plugin-x", "a" * 40, self.INFO)
+            old = catalog.entry("/nowhere", "bob/hub-plugin-x", "b" * 40, self.INFO, {"name": "x", "added": "2026-10-03"})
+        self.assertEqual(new["added"], catalog.datetime.date.today().isoformat())
+        self.assertEqual(old["added"], "2026-10-03")
+
+
 if __name__ == "__main__":
     unittest.main()
