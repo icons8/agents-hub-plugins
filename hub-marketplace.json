@@ -252,9 +252,9 @@
    "type": "plugin",
    "source": {
     "github": "icons8/hub-plugin-ios-themes",
-    "sha": "2311c9f0c7049f8a4e376de06818551bd3472700"
+    "sha": "86c8a0f139b9af7738e4ab403536a5707edbb327"
    },
-   "version": "1.1.1",
+   "version": "1.1.3",
    "description": "Hub themes for an iOS developer: Liquid Glass, light, glass over a wallpaper in the spirit of iOS 26; Blueprint, a dark Interface Builder blueprint with an orange accent. Icons8 icons and avatars in the iOS style",
    "category": "look",
    "tags": [
@@ -263,7 +263,7 @@
    "author": "ManyLattice",
    "upstream": {
     "github": "ManyLattice/hub-plugin-ios-themes",
-    "sha": "ebc8240756f8ce4b858e11b17db2878772fbdc91"
+    "sha": "37a69596d67fe3544732e9ba554bbd16ba9c0fd3"
    },
    "icon": "icons/ios-themes.png",
    "hubs": 4,
