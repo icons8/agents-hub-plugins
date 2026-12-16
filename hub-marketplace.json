@@ -464,6 +464,30 @@
    }
   },
   {
+   "name": "principles",
+   "type": "plugin",
+   "source": {
+    "github": "icons8/hub-plugin-principles",
+    "sha": "fbb2e978aa6ec8c54de1d2b71710d1c0997867a7"
+   },
+   "version": "0.3.3",
+   "description": "What each agent remembers: its base (package, skills, principles, evals) and its profile line by line, as written or in plain words, main lines first. A correction goes to the agent itself, pinned and eval-set rules through agent-dev. Plain-words retelling by a button (or by itself, a setting)",
+   "category": "work",
+   "tags": [
+    "page"
+   ],
+   "author": "Eugenius-S",
+   "upstream": {
+    "github": "Eugenius-S/hub-plugin-principles",
+    "sha": "e9f8b1a3573315977f6df0b7c537a839046449b2"
+   },
+   "icon": "icons/principles.svg",
+   "added": "2026-12-16",
+   "rights": {
+    "page": true
+   }
+  },
+  {
    "name": "quiet-unread",
    "type": "plugin",
    "source": {

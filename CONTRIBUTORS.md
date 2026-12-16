@@ -14,6 +14,7 @@ plugin stays its author's. Built by `tools/catalog.py contributors` from `hub-ma
 - **hub-design** — original repo [Eugenius-S/hub-plugin-hub-design](https://github.com/Eugenius-S/hub-plugin-hub-design)
 - **mascots** — original repo [Eugenius-S/hub-plugin-mascots](https://github.com/Eugenius-S/hub-plugin-mascots)
 - **pin-directions** — original repo [Eugenius-S/hub-plugin-pin-directions](https://github.com/Eugenius-S/hub-plugin-pin-directions)
+- **principles** — original repo [Eugenius-S/hub-plugin-principles](https://github.com/Eugenius-S/hub-plugin-principles)
 - **quiet-unread** — original repo [Eugenius-S/hub-plugin-quiet-unread](https://github.com/Eugenius-S/hub-plugin-quiet-unread)
 - **reveal-links** — original repo [Eugenius-S/hub-plugin-reveal-links](https://github.com/Eugenius-S/hub-plugin-reveal-links)
 - **video-feedback** — original repo [Eugenius-S/hub-plugin-video-feedback](https://github.com/Eugenius-S/hub-plugin-video-feedback)
