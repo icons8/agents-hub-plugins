@@ -209,9 +209,9 @@
    "type": "plugin",
    "source": {
     "github": "icons8/hub-plugin-hub-design",
-    "sha": "e463f41ac965221a73ccc1842bd92d75bc5f5d14"
+    "sha": "1fa01ebbf79ec3f727d069b9670997eed1d4b673"
    },
-   "version": "0.46.1",
+   "version": "0.47.8",
    "description": "A design canvas inside the hub. Point at an element or an area and comment: the designer gets precise edits. Hand edits, tweaks, PDF export, and a start screen with every design you ever made.",
    "category": "tools",
    "tags": [
@@ -221,9 +221,9 @@
    "author": "Eugenius-S",
    "upstream": {
     "github": "Eugenius-S/hub-plugin-hub-design",
-    "sha": "bed3ce6b2aff2e4c5bfc255758f1b4cac78ba0cf"
+    "sha": "0874cf2b4b06af6b994bc3756a3128fa7d990cc5"
    },
-   "icon": "icons/hub-design.png",
+   "icon": "icons/hub-design.svg",
    "hubs": 2,
    "added": "2026-10-20",
    "rights": {
