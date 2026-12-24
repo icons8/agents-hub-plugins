@@ -698,9 +698,9 @@
    "type": "plugin",
    "source": {
     "github": "icons8/hub-plugin-video-feedback",
-    "sha": "b7a847ea6cbf6f83aa230eec955787024ab783b0"
+    "sha": "ef2b2162c22900948f7353bd9fb3bcdcabc6c279"
    },
-   "version": "0.9.27",
+   "version": "0.9.28",
    "description": "Show and tell instead of writing: press the camera next to the microphone and the screen and your voice start recording 3 seconds later. Draw on the screen with a pen, tag a Motion Gallery animation at a frame. The hub turns it into feedback by points. Costs more tokens than text.",
    "category": "feed",
    "tags": [
@@ -709,7 +709,7 @@
    "author": "Eugenius-S",
    "upstream": {
     "github": "Eugenius-S/hub-plugin-video-feedback",
-    "sha": "17c56b84e58d132a7420d23ffd4559fc39f57043"
+    "sha": "d76ed9791598fbb2522e1bb4106ccbc41c834289"
    },
    "icon": "icons/video-feedback.svg",
    "hubs": 2,
